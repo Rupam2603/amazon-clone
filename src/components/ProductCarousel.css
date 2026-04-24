@@ -1,0 +1,8 @@
+.prod-carousel { padding: 24px 0; }
+.pc-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.pc-arrows { display: flex; gap: 4px; }
+.pc-arrows button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--amazon-border); background: var(--amazon-white); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: var(--transition); }
+.pc-arrows button:hover { background: #f0f0f0; }
+.pc-track { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.pc-track::-webkit-scrollbar { display: none; }
+.pc-slide { min-width: 240px; max-width: 240px; scroll-snap-align: start; flex-shrink: 0; }

@@ -1,0 +1,112 @@
+.home-page { padding-bottom: 0; }
+
+/* Section Headers */
+.section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.section-link { font-size: 14px; color: var(--amazon-link); font-weight: 500; text-decoration: none; }
+.section-link:hover { color: var(--amazon-blue-hover); text-decoration: underline; }
+
+/* Deals Section */
+.deals-section { padding: 28px 0; }
+.deals-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+
+/* Services Strip */
+.services-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 28px 0;
+}
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--amazon-white);
+  padding: 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s;
+}
+.service-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.service-icon { font-size: 32px; flex-shrink: 0; }
+.service-item strong { display: block; font-size: 14px; font-weight: 700; color: var(--amazon-text); }
+.service-item span { font-size: 12px; color: var(--amazon-text-light); }
+
+/* Promotional Banners */
+.promo-banners { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 12px 0 28px; }
+.promo-card {
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+.promo-prime {
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 50%, #16213e 100%);
+  color: #fff;
+}
+.promo-seller {
+  background: linear-gradient(135deg, #232f3e 0%, #37475a 100%);
+  color: #fff;
+}
+.promo-content { position: relative; z-index: 2; max-width: 70%; }
+.promo-badge {
+  display: inline-block;
+  background: #00a8e1;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 3px 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+.promo-card h3 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+.promo-card p { font-size: 14px; opacity: .85; margin-bottom: 18px; line-height: 1.5; }
+.promo-visual {
+  font-size: 72px;
+  opacity: .15;
+  position: absolute;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Trust Banner */
+.trust-banner {
+  background: linear-gradient(135deg, var(--amazon-dark) 0%, var(--amazon-dark-light) 100%);
+  padding: 48px 0;
+  margin-top: 20px;
+}
+.trust-inner h2 { color: #fff; font-size: 26px; font-weight: 700; text-align: center; margin-bottom: 28px; }
+.trust-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.trust-card {
+  text-align: center;
+  padding: 28px 16px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(4px);
+}
+.trust-num {
+  display: block;
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--amazon-orange);
+  margin-bottom: 6px;
+}
+.trust-card span { color: rgba(255,255,255,.8); font-size: 14px; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .services-strip { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .promo-banners { grid-template-columns: 1fr; }
+  .trust-cards { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .services-strip { grid-template-columns: 1fr; }
+  .trust-cards { grid-template-columns: 1fr; }
+}

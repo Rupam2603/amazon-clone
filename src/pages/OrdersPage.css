@@ -1,0 +1,18 @@
+.orders-page h1 { font-size: 28px; font-weight: 500; margin-bottom: 20px; }
+.op-empty { text-align: center; padding: 40px; background: var(--amazon-white); border-radius: var(--radius-md); }
+.op-empty p { margin-bottom: 16px; color: var(--amazon-text-light); }
+.op-card { background: var(--amazon-white); border: 1px solid var(--amazon-border); border-radius: var(--radius-md); margin-bottom: 16px; overflow: hidden; }
+.op-header { display: flex; gap: 24px; padding: 14px 20px; background: #f0f2f2; border-bottom: 1px solid var(--amazon-border); font-size: 13px; flex-wrap: wrap; }
+.op-label { display: block; color: #565959; font-size: 11px; text-transform: uppercase; font-weight: 600; }
+.op-id { margin-left: auto; color: var(--amazon-link); }
+.op-status { font-weight: 600; text-transform: capitalize; }
+.op-processing { color: #e47911; }
+.op-shipped { color: #007185; }
+.op-delivered { color: var(--amazon-green); }
+.op-cancelled { color: var(--amazon-red); }
+.op-items { padding: 16px 20px; }
+.op-item { display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px solid #f0f0f0; }
+.op-item:last-child { border-bottom: none; }
+.op-item img { width: 80px; height: 80px; object-fit: contain; }
+.op-item-title { font-size: 14px; font-weight: 500; margin-bottom: 4px; }
+.op-item p { font-size: 13px; color: var(--amazon-text-light); }

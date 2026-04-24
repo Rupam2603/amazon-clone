@@ -1,0 +1,12 @@
+.cart-item { display: flex; gap: 16px; padding: 20px; background: var(--amazon-white); border-bottom: 1px solid var(--amazon-border); }
+.ci-img { width: 180px; height: 180px; object-fit: contain; flex-shrink: 0; }
+.ci-details { flex: 1; }
+.ci-title { font-size: 16px; font-weight: 500; margin-bottom: 4px; }
+.ci-brand { font-size: 13px; color: var(--amazon-text-light); margin-bottom: 4px; }
+.ci-stock { font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+.ci-actions { display: flex; align-items: center; gap: 12px; }
+.ci-qty { padding: 4px 8px; border: 1px solid var(--amazon-border); border-radius: 7px; font-size: 13px; background: #f0f2f2; cursor: pointer; }
+.ci-delete { background: none; border: none; color: var(--amazon-link); font-size: 13px; cursor: pointer; }
+.ci-delete:hover { text-decoration: underline; color: var(--amazon-blue-hover); }
+.ci-price { font-size: 18px; font-weight: 700; white-space: nowrap; }
+@media (max-width: 600px) { .ci-img { width: 100px; height: 100px; } }

@@ -1,0 +1,8 @@
+.subnav { background: var(--amazon-dark-light); height: 39px; display: flex; align-items: center; }
+.subnav-inner { display: flex; align-items: center; gap: 4px; max-width: 1500px; margin: 0 auto; padding: 0 16px; overflow-x: auto; width: 100%; }
+.subnav-inner::-webkit-scrollbar { display: none; }
+.subnav-all { display: flex; align-items: center; gap: 4px; color: var(--amazon-white); font-size: 14px; font-weight: 700; padding: 6px 10px; cursor: pointer; border: 1px solid transparent; border-radius: 2px; white-space: nowrap; }
+.subnav-all:hover { border-color: var(--amazon-white); }
+.subnav-link { color: var(--amazon-white); font-size: 14px; padding: 6px 10px; white-space: nowrap; border: 1px solid transparent; border-radius: 2px; text-decoration: none; font-weight: 500; }
+.subnav-link:hover { border-color: var(--amazon-white); text-decoration: none; color: var(--amazon-white); }
+.subnav-arrow { font-size: 8px; color: #a7acb2; margin-left: 2px; vertical-align: middle; }

@@ -1,0 +1,3 @@
+.star-rating { display: flex; align-items: center; gap: 4px; }
+.stars { display: flex; color: var(--amazon-star); }
+.rating-count { font-size: 13px; color: var(--amazon-link); }
